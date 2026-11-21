@@ -1,0 +1,19 @@
+{
+  "github_repo": "ValdVdC/gpr-modpack-updates",
+  "gpr_local_dir": "C:\\Users\\Picahu\\AppData\\Roaming\\.minecraft\\versions\\GPR",
+  "managed_paths": [
+    "config/openloader/packs/gpr_progression",
+    "config/ras/blocks_lock.json",
+    "config/ras/items_lock.json",
+    "config/ras/attributes",
+    "config/reap-server.toml",
+    "config/roadweaver/roadweaver.json",
+    "config/sable-common.toml",
+    "config/sable-server.toml",
+    "config/servercore",
+    "kubejs/data",
+    "kubejs/server_scripts",
+    "mods/precise-gui-scale-neoforge-1.0.2.jar"
+  ],
+  "remove_files": []
+}
