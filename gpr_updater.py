@@ -874,6 +874,35 @@ class GPRHubApp(ctk.CTk):
         vf = self._version_file(pack_dir, pack_id)
         return vf.read_text(encoding="utf-8").strip() if vf.exists() else ""
 
+    @staticmethod
+    def _parse_ver_tuple(v: str) -> tuple[int, ...]:
+        parts = []
+        for token in (v or "").lstrip("vV").split("."):
+            digits = "".join(ch for ch in token if ch.isdigit())
+            parts.append(int(digits) if digits else 0)
+        return tuple(parts)
+
+    def _format_cumulative_notes(self, manifest: dict, local_ver: str, remote_ver: str, fallback: str) -> str:
+        changelog = manifest.get("changelog") or []
+        if not isinstance(changelog, list) or not changelog:
+            return (manifest.get("notes") or "").strip() or fallback
+
+        local_t = self._parse_ver_tuple(local_ver) if local_ver else ()
+        missing = []
+        for entry in changelog:
+            if not isinstance(entry, dict):
+                continue
+            ev = str(entry.get("version", "")).strip()
+            en = str(entry.get("notes", "")).strip()
+            if not ev or not en:
+                continue
+            if not local_t or self._parse_ver_tuple(ev) > local_t:
+                missing.append(f"• v{ev}\n  {en}")
+
+        if missing:
+            return "\n\n".join(missing)
+        return (manifest.get("notes") or "").strip() or fallback
+
     def _check_updates_async(self):
         if self.busy or not self.active_pack:
             return
@@ -898,7 +927,7 @@ class GPRHubApp(ctk.CTk):
             self.remote_manifest = manifest
 
             remote_ver = manifest.get("version", "?")
-            notes = (manifest.get("notes") or "").strip() or pack.get("tagline", "Sem notas de versão.")
+            notes = self._format_cumulative_notes(manifest, local_ver, remote_ver, pack.get("tagline", "Sem notas de versão."))
             files = manifest.get("files", {})
             self.ui_queue.put(("addons", normalize_addons(manifest)))
 

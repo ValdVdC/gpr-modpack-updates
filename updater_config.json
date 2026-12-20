@@ -22,8 +22,6 @@
         "mods/CustomSkinLoader_ForgeV2-14.28.jar",
         "config/emi.css",
         "config/spoiled-client.toml",
-        "config/darkness.properties",
-        "config/ezweight/config.toml",
         "config/ezweight/levels.json",
         "config/openloader/data/IW_fluid_gen_disabler.zip",
         "kubejs/server_scripts/disable_tacz_extended_mags.js",
