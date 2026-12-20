@@ -1,19 +1,62 @@
 {
-  "github_repo": "ValdVdC/gpr-modpack-updates",
-  "gpr_local_dir": "C:\\Users\\Picahu\\AppData\\Roaming\\.minecraft\\versions\\GPR",
-  "managed_paths": [
-    "config/openloader/packs/gpr_progression",
-    "config/ras/blocks_lock.json",
-    "config/ras/items_lock.json",
-    "config/ras/attributes",
-    "config/reap-server.toml",
-    "config/roadweaver/roadweaver.json",
-    "config/sable-common.toml",
-    "config/sable-server.toml",
-    "config/servercore",
-    "kubejs/data",
-    "kubejs/server_scripts",
-    "mods/precise-gui-scale-neoforge-1.0.2.jar"
-  ],
-  "remove_files": []
+  "hub_name": "Modpack Hub",
+  "catalog_repo": "ValdVdC/gpr-modpack-updates",
+  "packs": {
+    "cursed": {
+      "name": "Cursed Walking Tactical",
+      "tagline": "Apocalipse zumbi tático com TaCZ, carregadores físicos, loot 3D e Create 6.",
+      "mc_version": "1.20.1",
+      "loader": "Forge 47.4.28",
+      "server_ip": "enx-cirion-129.enx.host:10955",
+      "accent_color": "#22c55e",
+      "badge": "ATIVO",
+      "default_folder": "Cursed",
+      "github_repo": "ValdVdC/gpr-modpack-updates",
+      "local_dir": "C:\\Users\\Picahu\\.gemini\\antigravity\\scratch\\cursed-walking-3.3\\client",
+      "managed_paths": [
+        "mods/tacz-magazine-addon-1.0.0.jar",
+        "mods/create_connected-1.2.4-mc1.20.1-all.jar",
+        "mods/createaddition-1.20.1-1.3.3.jar",
+        "mods/createdieselgenerators-1.20.1-1.3.12.jar",
+        "mods/gunflashlight-2.11.2.jar",
+        "mods/CustomSkinLoader_ForgeV2-14.28.jar",
+        "config/emi.css",
+        "config/spoiled-client.toml",
+        "config/darkness.properties",
+        "config/ezweight/config.toml",
+        "config/ezweight/levels.json",
+        "config/openloader/data/IW_fluid_gen_disabler.zip",
+        "kubejs/server_scripts/disable_tacz_extended_mags.js",
+        "kubejs/server_scripts/fix_tacz_workbench.js",
+        "kubejs/server_scripts/create_gunpowder_automation.js",
+        "kubejs/server_scripts/create_ore_automation.js",
+        "kubejs/server_scripts/realistic_slow_regen.js",
+        "datapacks/datapacks/CWRecipeChanges/data/tacz/recipes/gun_smith_table.json"
+      ],
+      "remove_files": [
+        "mods/spore_1.20.1_2.2.0j.jar",
+        "mods/Flashier Flashlights 1.2.0.jar",
+        "mods/dynamiclights-v1.9-mc1.17-1.21.5-mod.jar",
+        "mods/tl_skin_cape_forge_1.20_1.20.1-1.32.jar",
+        "mods/MobDismemberment-1.20.1-8.0.0.jar",
+        "mods/ParCool-1.20.1-3.4.1.5.jar",
+        "mods/legendarysurvivaloverhaul-1.20.1-2.3.23.1.jar",
+        "kubejs/startup_scripts/hardcore_short_stacks.js"
+      ]
+    },
+    "gpr": {
+      "name": "GPR Modpack",
+      "tagline": "RPG, Magia, Bosses e Create 6 com progressão customizada.",
+      "mc_version": "1.21.1",
+      "loader": "NeoForge 21.1.262",
+      "server_ip": "enx-cirion-129.enx.host:10955",
+      "accent_color": "#eab308",
+      "badge": "ARQUIVADO",
+      "default_folder": "GPR",
+      "github_repo": "ValdVdC/gpr-modpack-updates",
+      "local_dir": "C:\\Users\\Picahu\\AppData\\Roaming\\.minecraft\\versions\\GPR",
+      "managed_paths": [],
+      "remove_files": []
+    }
+  }
 }

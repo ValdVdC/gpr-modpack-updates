@@ -1,0 +1,33 @@
+{
+  "hub_name": "Modpack Hub",
+  "updater_version": "2.0.0",
+  "updater_download_url": "https://github.com/ValdVdC/gpr-modpack-updates/releases/latest/download/Modpack-Hub.exe",
+  "modpacks": [
+    {
+      "id": "cursed",
+      "name": "Cursed Walking Tactical",
+      "tagline": "Apocalipse zumbi tático com TaCZ, carregadores físicos, loot 3D e Create 6.",
+      "mc_version": "1.20.1",
+      "loader": "Forge 47.4.28",
+      "server_ip": "enx-cirion-129.enx.host:10955",
+      "accent_color": "#22c55e",
+      "badge": "ATIVO",
+      "repo": "ValdVdC/gpr-modpack-updates",
+      "manifest_url": "https://github.com/ValdVdC/gpr-modpack-updates/releases/latest/download/manifest.json",
+      "default_folder": "Cursed"
+    },
+    {
+      "id": "gpr",
+      "name": "GPR Modpack",
+      "tagline": "RPG, Magia, Bosses e Create 6 com progressão customizada.",
+      "mc_version": "1.21.1",
+      "loader": "NeoForge 21.1.262",
+      "server_ip": "enx-cirion-129.enx.host:10955",
+      "accent_color": "#eab308",
+      "badge": "ARQUIVADO",
+      "repo": "ValdVdC/gpr-modpack-updates",
+      "manifest_url": "https://github.com/ValdVdC/gpr-modpack-updates/releases/latest/download/manifest.json",
+      "default_folder": "GPR"
+    }
+  ]
+}
